@@ -1,0 +1,13 @@
+{
+  "name": "bonusscoop-toolkit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dependency-free static-site SEO linter and IndexNow submitter used to run bonusscoop.com",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "lint": "node scripts/seo-lint.mjs --dist dist --site https://example.com",
+    "indexnow": "node scripts/indexnow.mjs --host example.com --sitemap dist/sitemap.xml"
+  }
+}
